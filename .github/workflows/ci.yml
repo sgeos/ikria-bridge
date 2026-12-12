@@ -64,7 +64,7 @@ jobs:
           ref: 504d4c4b8b47839738dca17c6f6d9e7a19628f3f # matching flight records
           persist-credentials: false
           path: ikria
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # verified official history, 2026-11-18
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # verified official history, 2026-11-18
         with:
           toolchain: stable
           components: rustfmt, clippy
@@ -78,7 +78,7 @@ jobs:
       # or, for Rust. Pinned by hash, rust-toolchain cannot read the toolchain from the
       # ref name, so it needs the toolchain input:
       #
-      # - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # verified official history, 2026-11-18
+      # - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # verified official history, 2026-11-18
       #   with:
       #     toolchain: stable
       # - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
@@ -117,7 +117,7 @@ jobs:
           rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
           -color
       - name: zizmor
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           version: 1.31.1
           advanced-security: false
